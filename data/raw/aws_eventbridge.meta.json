@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "eventbridge",
+  "url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-quota.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T13:05:39.325772+00:00",
+  "sha256": "26ec85b5b980ecc7b619d82614ef53bc989f29b089d2a6a226f708a815947d4c",
+  "chars": 24488
+}

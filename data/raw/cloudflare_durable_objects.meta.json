@@ -1,0 +1,9 @@
+{
+  "vendor": "cloudflare",
+  "service": "durable_objects",
+  "url": "https://developers.cloudflare.com/durable-objects/platform/limits/",
+  "fetch_method": "llms_txt",
+  "scraped_at": "2026-12-31T13:05:48.835728+00:00",
+  "sha256": "584719759e7882349a46cc962393b1ae7658f8d1dd51b639bac81f35a0c8e608",
+  "chars": 17232
+}

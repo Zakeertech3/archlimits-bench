@@ -68,5 +68,30 @@
     "service": "firestore",
     "url": "https://docs.cloud.google.com/firestore/quotas",
     "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "step_functions",
+    "url": "https://docs.aws.amazon.com/step-functions/latest/dg/service-quotas.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "eventbridge",
+    "url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-quota.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "sns_large_messages",
+    "url": "https://docs.aws.amazon.com/sns/latest/dg/large-message-payloads.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "cloudflare",
+    "service": "durable_objects",
+    "url": "https://developers.cloudflare.com/durable-objects/platform/limits/",
+    "fetch_method": "llms_txt",
+    "direct_mode": "accept_markdown"
   }
 ]

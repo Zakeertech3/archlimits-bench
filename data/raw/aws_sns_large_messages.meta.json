@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "sns_large_messages",
+  "url": "https://docs.aws.amazon.com/sns/latest/dg/large-message-payloads.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T13:05:48.558251+00:00",
+  "sha256": "2170da0361844b18abae22b0c485a04101224d433a48767d7a458900358c2a00",
+  "chars": 15425
+}

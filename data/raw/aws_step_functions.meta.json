@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "step_functions",
+  "url": "https://docs.aws.amazon.com/step-functions/latest/dg/service-quotas.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T13:05:28.991348+00:00",
+  "sha256": "0f6aabd93871fe0205e00177adaa60093847632e767eb351d7a412c0cfec6647",
+  "chars": 21474
+}
