@@ -1,0 +1,9 @@
+{
+  "vendor": "gcp",
+  "service": "cloud_storage",
+  "url": "https://docs.cloud.google.com/storage/quotas",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T15:48:41.178962+00:00",
+  "sha256": "28c7f02deea87513d67c4a597e75f3aad81380c14b35e36d3c1441cc35306376",
+  "chars": 29807
+}

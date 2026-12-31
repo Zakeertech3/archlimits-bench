@@ -93,5 +93,181 @@
     "url": "https://developers.cloudflare.com/durable-objects/platform/limits/",
     "fetch_method": "llms_txt",
     "direct_mode": "accept_markdown"
+  },
+  {
+    "vendor": "cloudflare",
+    "service": "r2",
+    "url": "https://developers.cloudflare.com/r2/platform/limits/",
+    "fetch_method": "llms_txt",
+    "direct_mode": "accept_markdown"
+  },
+  {
+    "vendor": "cloudflare",
+    "service": "kv",
+    "url": "https://developers.cloudflare.com/kv/platform/limits/",
+    "fetch_method": "llms_txt",
+    "direct_mode": "accept_markdown"
+  },
+  {
+    "vendor": "cloudflare",
+    "service": "workflows",
+    "url": "https://developers.cloudflare.com/workflows/reference/limits/",
+    "fetch_method": "llms_txt",
+    "direct_mode": "accept_markdown"
+  },
+  {
+    "vendor": "cloudflare",
+    "service": "vectorize",
+    "url": "https://developers.cloudflare.com/vectorize/platform/limits/",
+    "fetch_method": "llms_txt",
+    "direct_mode": "accept_markdown"
+  },
+  {
+    "vendor": "cloudflare",
+    "service": "pages",
+    "url": "https://developers.cloudflare.com/pages/platform/limits/",
+    "fetch_method": "llms_txt",
+    "direct_mode": "accept_markdown"
+  },
+  {
+    "vendor": "supabase",
+    "service": "realtime",
+    "url": "https://supabase.com/docs/guides/realtime/limits",
+    "fetch_method": "llms_txt",
+    "direct_mode": "dot_md"
+  },
+  {
+    "vendor": "azure",
+    "service": "service_bus",
+    "url": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-quotas",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "azure",
+    "service": "cosmos_db",
+    "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/concepts-limits",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "azure",
+    "service": "functions",
+    "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "kinesis_data_streams",
+    "url": "https://docs.aws.amazon.com/streams/latest/dev/service-sizes-and-limits.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "firehose",
+    "url": "https://docs.aws.amazon.com/firehose/latest/dev/limits.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "gcp",
+    "service": "pubsub",
+    "url": "https://docs.cloud.google.com/pubsub/quotas",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "gcp",
+    "service": "cloud_tasks",
+    "url": "https://docs.cloud.google.com/tasks/docs/quotas",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "gcp",
+    "service": "bigquery",
+    "url": "https://docs.cloud.google.com/bigquery/quotas",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "cloudflare",
+    "service": "hyperdrive",
+    "url": "https://developers.cloudflare.com/hyperdrive/platform/limits/",
+    "fetch_method": "llms_txt",
+    "direct_mode": "accept_markdown"
+  },
+  {
+    "vendor": "cloudflare",
+    "service": "workers_ai",
+    "url": "https://developers.cloudflare.com/workers-ai/platform/limits/",
+    "fetch_method": "llms_txt",
+    "direct_mode": "accept_markdown"
+  },
+  {
+    "vendor": "aws",
+    "service": "s3",
+    "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/BucketRestrictions.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "ecs",
+    "url": "https://docs.aws.amazon.com/general/latest/gr/ecs-service.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "cloudfront",
+    "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-limits.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "appsync",
+    "url": "https://docs.aws.amazon.com/general/latest/gr/appsync.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "azure",
+    "service": "event_hubs",
+    "url": "https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-quotas",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "azure",
+    "service": "api_management",
+    "url": "https://learn.microsoft.com/en-us/azure/api-management/service-limits",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "azure",
+    "service": "container_apps",
+    "url": "https://learn.microsoft.com/en-us/azure/container-apps/quotas",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "azure",
+    "service": "logic_apps",
+    "url": "https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-limits-and-config",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "gcp",
+    "service": "cloud_storage",
+    "url": "https://docs.cloud.google.com/storage/quotas",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "gcp",
+    "service": "cloud_workflows",
+    "url": "https://docs.cloud.google.com/workflows/quotas",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "gcp",
+    "service": "spanner",
+    "url": "https://docs.cloud.google.com/spanner/quotas",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "s3_multipart",
+    "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/qfacts.html",
+    "fetch_method": "firecrawl"
   }
 ]

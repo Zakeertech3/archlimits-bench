@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "s3_multipart",
+  "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/qfacts.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T15:52:11.401062+00:00",
+  "sha256": "1514d5c093c551959f68d0045c3a25f845c50580175364fa654aa08fd9ffff00",
+  "chars": 6041
+}

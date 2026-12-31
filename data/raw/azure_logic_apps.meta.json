@@ -1,0 +1,9 @@
+{
+  "vendor": "azure",
+  "service": "logic_apps",
+  "url": "https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-limits-and-config",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T15:48:31.466275+00:00",
+  "sha256": "ce0095ca420a36b701169a4ef803fc162d7c94dce569894b6f77ae70454fa78c",
+  "chars": 105267
+}

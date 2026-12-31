@@ -1,0 +1,9 @@
+{
+  "vendor": "gcp",
+  "service": "cloud_tasks",
+  "url": "https://docs.cloud.google.com/tasks/docs/quotas",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T14:24:56.268593+00:00",
+  "sha256": "ca2068f0e6cf38900bee7e12fc344980adb278ec28a882c95161fb1b780c3814",
+  "chars": 6328
+}

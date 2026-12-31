@@ -1,0 +1,9 @@
+{
+  "vendor": "gcp",
+  "service": "spanner",
+  "url": "https://docs.cloud.google.com/spanner/quotas",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T15:49:01.602157+00:00",
+  "sha256": "4c68eb06a21e67b85e6992ffba2e6fa4b441cfae3d4b418f670eb78af469d641",
+  "chars": 23964
+}

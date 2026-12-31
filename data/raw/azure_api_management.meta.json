@@ -1,0 +1,9 @@
+{
+  "vendor": "azure",
+  "service": "api_management",
+  "url": "https://learn.microsoft.com/en-us/azure/api-management/service-limits",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T15:48:11.444470+00:00",
+  "sha256": "371e6891df129e9262dcacac290395da883290115afe006fee66d044f20775db",
+  "chars": 9624
+}

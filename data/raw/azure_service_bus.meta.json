@@ -1,0 +1,9 @@
+{
+  "vendor": "azure",
+  "service": "service_bus",
+  "url": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-quotas",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T14:23:54.469439+00:00",
+  "sha256": "28ca2c39a1291abae833ab2c2cc9d699d938931d4caa08107aa3bdb894ce607b",
+  "chars": 14770
+}

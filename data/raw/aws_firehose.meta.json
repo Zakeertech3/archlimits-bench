@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "firehose",
+  "url": "https://docs.aws.amazon.com/firehose/latest/dev/limits.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T14:24:36.560047+00:00",
+  "sha256": "d76229cf6183bacb9e1370371a7233ef867629a35cf2629397b4c4324c371986",
+  "chars": 17245
+}

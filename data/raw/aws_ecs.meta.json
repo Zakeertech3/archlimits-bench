@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "ecs",
+  "url": "https://docs.aws.amazon.com/general/latest/gr/ecs-service.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T15:51:50.406770+00:00",
+  "sha256": "0f8be7d8dc52e606fa0da44365f7a7853907ce3394baab0c27a2a91c712f0dd1",
+  "chars": 35362
+}

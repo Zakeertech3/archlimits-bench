@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "cloudfront",
+  "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-limits.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T15:47:30.320447+00:00",
+  "sha256": "79f5d7bbe45b59dd570bf6041bd0aaf442f95d4fd1098be14e65a1c4f777e410",
+  "chars": 39240
+}

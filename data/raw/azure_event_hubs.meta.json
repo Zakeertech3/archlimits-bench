@@ -1,0 +1,9 @@
+{
+  "vendor": "azure",
+  "service": "event_hubs",
+  "url": "https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-quotas",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T15:47:58.770153+00:00",
+  "sha256": "b541dd1c4af3df120e487a14f2f0637fde23088c6c4bb1f320c6419b11d877c9",
+  "chars": 8575
+}

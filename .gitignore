@@ -6,3 +6,6 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 logs/
+
+logs/v100_sanity_*
+data/tasks/batch_*.jsonl

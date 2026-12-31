@@ -1,0 +1,9 @@
+{
+  "vendor": "gcp",
+  "service": "pubsub",
+  "url": "https://docs.cloud.google.com/pubsub/quotas",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T14:24:46.886990+00:00",
+  "sha256": "a8e1177f6ebaf3601a094dcad20953122e08f0e293001dfa980269010ade961f",
+  "chars": 16792
+}

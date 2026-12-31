@@ -1,0 +1,9 @@
+{
+  "vendor": "azure",
+  "service": "functions",
+  "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T14:24:15.606428+00:00",
+  "sha256": "d7d159f03e826ab3e4c6e89abaf8a9edf5f8698a7c47dbf04cba46311e2aba4d",
+  "chars": 39557
+}

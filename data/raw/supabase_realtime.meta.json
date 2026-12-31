@@ -1,0 +1,9 @@
+{
+  "vendor": "supabase",
+  "service": "realtime",
+  "url": "https://supabase.com/docs/guides/realtime/limits",
+  "fetch_method": "llms_txt",
+  "scraped_at": "2026-12-31T14:23:50.291215+00:00",
+  "sha256": "2002eaee84a12eb7139bef2e71ccbd60c70b8c2ef5d64a83fa0a8b2b21cc98be",
+  "chars": 6165
+}

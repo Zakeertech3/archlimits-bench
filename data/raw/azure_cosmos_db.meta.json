@@ -1,0 +1,9 @@
+{
+  "vendor": "azure",
+  "service": "cosmos_db",
+  "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/concepts-limits",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T14:24:06.348290+00:00",
+  "sha256": "7fc1e8e4a545177898e6a90773200681d0c07fa07c61d2877d41d84c1064c759",
+  "chars": 31222
+}

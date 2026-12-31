@@ -1,0 +1,9 @@
+{
+  "vendor": "azure",
+  "service": "container_apps",
+  "url": "https://learn.microsoft.com/en-us/azure/container-apps/quotas",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T15:48:21.794453+00:00",
+  "sha256": "c285abf144b51883712488b516913689a984fa328bb2b323caa7b3a491b59f80",
+  "chars": 10503
+}

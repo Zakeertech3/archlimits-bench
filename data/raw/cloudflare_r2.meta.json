@@ -1,0 +1,9 @@
+{
+  "vendor": "cloudflare",
+  "service": "r2",
+  "url": "https://developers.cloudflare.com/r2/platform/limits/",
+  "fetch_method": "llms_txt",
+  "scraped_at": "2026-12-31T14:23:49.037276+00:00",
+  "sha256": "42a5d171d49b04f88220e988806d3651b861aae6086372fbdb443b838cb3b37e",
+  "chars": 8327
+}

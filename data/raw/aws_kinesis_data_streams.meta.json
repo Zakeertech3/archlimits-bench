@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "kinesis_data_streams",
+  "url": "https://docs.aws.amazon.com/streams/latest/dev/service-sizes-and-limits.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T14:24:27.297184+00:00",
+  "sha256": "efd8a40211c72e803668f395a9fb552c31d66f49849142964d8c130992f42ac8",
+  "chars": 17914
+}

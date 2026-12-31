@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "s3",
+  "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/BucketRestrictions.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T15:51:40.663654+00:00",
+  "sha256": "d7e512ed0bc3871b0d392d4f7050ba9a40d8b7bd3766b544aaf76fe92ce47865",
+  "chars": 9737
+}
