@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "dynamodb",
+  "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/ServiceQuotas.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T11:42:55.408419+00:00",
+  "sha256": "55c0436b7fc9e7ff2dbd5aa01e639431978bc41ddc636356ab13b014a6d20aff",
+  "chars": 28144
+}

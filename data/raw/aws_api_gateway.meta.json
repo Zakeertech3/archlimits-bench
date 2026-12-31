@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "api_gateway",
+  "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-execution-service-limits-table.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T11:49:41.119772+00:00",
+  "sha256": "7dc2562d291c47f2e8f2740a82f14ab12e2b90f45ac218102ecbfa7ae264f061",
+  "chars": 14693
+}

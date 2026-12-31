@@ -1,0 +1,9 @@
+{
+  "vendor": "supabase",
+  "service": "edge_functions",
+  "url": "https://supabase.com/docs/guides/functions/limits",
+  "fetch_method": "llms_txt",
+  "scraped_at": "2026-12-31T11:42:32.522337+00:00",
+  "sha256": "35aab1bd4c2f22c3df1d0564f139e90c744e738bc26da6c4ab1bcf8e520576ea",
+  "chars": 7010
+}

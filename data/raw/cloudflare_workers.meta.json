@@ -1,0 +1,9 @@
+{
+  "vendor": "cloudflare",
+  "service": "workers",
+  "url": "https://developers.cloudflare.com/workers/platform/limits/",
+  "fetch_method": "llms_txt",
+  "scraped_at": "2026-12-31T11:42:31.641967+00:00",
+  "sha256": "671e2bf9fdb49128534e8567baffa1db4b782a2947082d89a730fee46c50c416",
+  "chars": 30828
+}

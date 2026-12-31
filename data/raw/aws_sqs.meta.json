@@ -1,0 +1,9 @@
+{
+  "vendor": "aws",
+  "service": "sqs",
+  "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/quotas-messages.html",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T11:43:04.753322+00:00",
+  "sha256": "ba9d41a83764640e3bab10b9d9af1041aa29e718890bd7ac8c61f2a08daa22c1",
+  "chars": 15586
+}

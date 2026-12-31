@@ -1,0 +1,72 @@
+[
+  {
+    "vendor": "cloudflare",
+    "service": "workers",
+    "url": "https://developers.cloudflare.com/workers/platform/limits/",
+    "fetch_method": "llms_txt",
+    "direct_mode": "accept_markdown"
+  },
+  {
+    "vendor": "cloudflare",
+    "service": "d1",
+    "url": "https://developers.cloudflare.com/d1/platform/limits/",
+    "fetch_method": "llms_txt",
+    "direct_mode": "accept_markdown"
+  },
+  {
+    "vendor": "cloudflare",
+    "service": "queues",
+    "url": "https://developers.cloudflare.com/queues/platform/limits/",
+    "fetch_method": "llms_txt",
+    "direct_mode": "accept_markdown"
+  },
+  {
+    "vendor": "supabase",
+    "service": "edge_functions",
+    "url": "https://supabase.com/docs/guides/functions/limits",
+    "fetch_method": "llms_txt",
+    "direct_mode": "dot_md"
+  },
+  {
+    "vendor": "aws",
+    "service": "lambda",
+    "url": "https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "api_gateway",
+    "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-execution-service-limits-table.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "dynamodb",
+    "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/ServiceQuotas.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "aws",
+    "service": "sqs",
+    "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/quotas-messages.html",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "vercel",
+    "service": "functions",
+    "url": "https://vercel.com/docs/functions/limitations",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "gcp",
+    "service": "cloud_run",
+    "url": "https://docs.cloud.google.com/run/quotas",
+    "fetch_method": "firecrawl"
+  },
+  {
+    "vendor": "gcp",
+    "service": "firestore",
+    "url": "https://docs.cloud.google.com/firestore/quotas",
+    "fetch_method": "firecrawl"
+  }
+]

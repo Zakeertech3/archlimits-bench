@@ -1,0 +1,9 @@
+{
+  "vendor": "vercel",
+  "service": "functions",
+  "url": "https://vercel.com/docs/functions/limitations",
+  "fetch_method": "firecrawl",
+  "scraped_at": "2026-12-31T11:43:12.587050+00:00",
+  "sha256": "8bc428a2d8b369b3d7eecc6aeba56d38f6225381228ca2d1635e3aa699b5c9e0",
+  "chars": 20078
+}
